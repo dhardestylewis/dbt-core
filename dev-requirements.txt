@@ -2,9 +2,9 @@ git+https://github.com/dbt-labs/dbt-adapters.git@main
 git+https://github.com/dbt-labs/dbt-adapters.git@main#subdirectory=dbt-tests-adapter
 git+https://github.com/dbt-labs/dbt-common.git@main
 git+https://github.com/dbt-labs/dbt-postgres.git@main
-black==23.3.0
+black==26.10.1
 bumpversion
-ddtrace==2.3.0
+ddtrace==4.17.0rc1
 docutils
 flake8
 flaky
